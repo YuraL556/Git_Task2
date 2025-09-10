@@ -6,5 +6,7 @@ five
 six
 seven
 eigth
+nine_nine
+ten_ten
 nine9
 ten10
